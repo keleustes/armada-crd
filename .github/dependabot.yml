@@ -84,3 +84,9 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    ignore:
+      # Hold k8s.io/* on 0.37.x: 0.38 needs a kube-openapi migration in cmd/builder
+      # (GetOperationIDAndTags removed) and a matching apiextensions-apiserver bump.
+      # Patch updates still flow.
+      - dependency-name: "k8s.io/*"
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
