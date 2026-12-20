@@ -3,7 +3,7 @@ module github.com/keleustes/armada-crd
 go 1.26.7
 
 require (
-	github.com/emicklei/go-restful/v3 v3.13.0
+	github.com/emicklei/go-restful/v3 v3.14.0
 	github.com/onsi/gomega v1.45.1
 	gopkg.in/yaml.v2 v2.4.0
 	k8s.io/api v0.37.4
